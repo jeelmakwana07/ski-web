@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Error | SKI{% endblock %}{% block content %}<div class="empty-state panel"><div class="empty-icon">!</div><h2>Something went wrong</h2><p>{{ message }}</p><a class="btn primary" href="{{ url_for('dashboard') }}">Return to dashboard</a></div>{% endblock %}
